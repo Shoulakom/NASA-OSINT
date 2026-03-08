@@ -1,0 +1,7 @@
+*.csv
+*.txt
+*.log
+*.sqlite
+*.pem
+*.key
+
